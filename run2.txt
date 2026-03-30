@@ -1,0 +1,218 @@
+﻿mvn : WARNING: A 
+terminally deprecated 
+method in 
+sun.misc.Unsafe has 
+been called
+At line:1 char:1
++ mvn spring-boot:run 
+2>&1 | Out-File "C:\Us
+ers\Admin\OneDrive\Des
+ktop\ ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (WARNING: A   
+  term...has been     
+called:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+WARNING: sun.misc.Unsa
+fe::staticFieldBase 
+has been called by com
+.google.inject.interna
+l.aop.HiddenClassDefin
+er (file:/C:/apache-ma
+ven-3.9.11/lib/guice-5
+.1.0-classes.jar)
+WARNING: Please 
+consider reporting 
+this to the 
+maintainers of class c
+om.google.inject.inter
+nal.aop.HiddenClassDef
+iner
+WARNING: sun.misc.Unsa
+fe::staticFieldBase 
+will be removed in a 
+future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------< com.smarttraffic:smart-traffic-backend >---------------
+[INFO] Building Smart Traffic Clearance System 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.3:run (default-cli) > test-compile @ smart-traffic-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ smart-traffic-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ smart-traffic-backend ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ smart-traffic-backend ---
+[INFO] skip non existing resourceDirectory C:\Users\Admin\OneDrive\Desktop\tt2\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ smart-traffic-backend ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.3:run (default-cli) < test-compile @ smart-traffic-backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.3:run (default-cli) @ smart-traffic-backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.3)
+
+2026-03-24T15:43:54.678+05:30  INFO 9448 --- [           main] c.smarttraffic.SmartTrafficApplication   : Starting SmartTrafficApplication using Java 25.0.1 with PID 9448 (C:\Users\Admin\OneDrive\Desktop\tt2\backend\target\classes started by Admin in C:\Users\Admin\OneDrive\Desktop\tt2\backend)
+2026-03-24T15:43:54.680+05:30 DEBUG 9448 --- [           main] c.smarttraffic.SmartTrafficApplication   : Running with Spring Boot v3.2.3, Spring v6.1.4
+2026-03-24T15:43:54.681+05:30  INFO 9448 --- [           main] c.smarttraffic.SmartTrafficApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-03-24T15:43:55.285+05:30  INFO 9448 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-24T15:43:55.333+05:30  INFO 9448 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 42 ms. Found 2 JPA repository interfaces.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/C:/Users/Admin/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.19/tomcat-embed-core-10.1.19.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2026-03-24T15:43:55.805+05:30  INFO 9448 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-03-24T15:43:55.814+05:30  INFO 9448 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-24T15:43:55.814+05:30  INFO 9448 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-03-24T15:43:55.855+05:30  INFO 9448 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-24T15:43:55.855+05:30  INFO 9448 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1125 ms
+2026-03-24T15:43:55.889+05:30  INFO 9448 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-24T15:43:56.060+05:30  INFO 9448 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:trafficdb user=SA
+2026-03-24T15:43:56.061+05:30  INFO 9448 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-24T15:43:56.069+05:30  INFO 9448 --- [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:trafficdb'
+2026-03-24T15:43:56.195+05:30  INFO 9448 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-24T15:43:56.248+05:30  INFO 9448 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-03-24T15:43:56.282+05:30  INFO 9448 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-24T15:43:56.492+05:30  INFO 9448 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-24T15:43:56.539+05:30  WARN 9448 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-24T15:43:57.247+05:30  INFO 9448 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    drop table if exists ambulances cascade 
+Hibernate: 
+    drop table if exists traffic_signals cascade 
+Hibernate: 
+    create table ambulances (
+        latitude float(53) not null,
+        longitude float(53) not null,
+        id bigint generated by default as identity,
+        status varchar(255) not null check (status in ('ACTIVE','IDLE','OFFLINE')),
+        vehicle_number varchar(255),
+        primary key (id)
+    )
+Hibernate: 
+    create table traffic_signals (
+        latitude float(53) not null,
+        longitude float(53) not null,
+        manual_override boolean,
+        id bigint generated by default as identity,
+        location_name varchar(255) not null,
+        status varchar(255) not null check (status in ('RED','YELLOW','GREEN')),
+        primary key (id)
+    )
+2026-03-24T15:43:57.297+05:30  INFO 9448 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-24T15:43:57.885+05:30  WARN 9448 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-24T15:43:58.200+05:30  INFO 9448 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-03-24T15:43:58.202+05:30  INFO 9448 --- [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-03-24T15:43:58.202+05:30  INFO 9448 --- [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@238a7e3d]]
+2026-03-24T15:43:58.203+05:30  INFO 9448 --- [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-03-24T15:43:58.210+05:30  INFO 9448 --- [           main] c.smarttraffic.SmartTrafficApplication   : Started SmartTrafficApplication in 3.908 seconds (process running for 4.237)
+2026-03-24T15:43:58.214+05:30  INFO 9448 --- [           main] c.smarttraffic.config.DataInitializer    : Seeding sample data...
+2026-03-24T15:43:58.217+05:30  INFO 9448 --- [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-03-24T15:43:58.239+05:30 ERROR 9448 --- [           main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+An attempt was made to call a method that does not exist. The attempt was made from the following location:
+
+    com.smarttraffic.config.DataInitializer.run(DataInitializer.java:30)
+
+The following method did not exist:
+
+    'com.smarttraffic.model.TrafficSignal$TrafficSignalBuilder com.smarttraffic.model.TrafficSignal.builder()'
+
+The calling method's class, com.smarttraffic.config.DataInitializer, was loaded from the following location:
+
+    file:/C:/Users/Admin/OneDrive/Desktop/tt2/backend/target/classes/com/smarttraffic/config/DataInitializer.class
+
+The called method's class, com.smarttraffic.model.TrafficSignal, is available from the following locations:
+
+    file:/C:/Users/Admin/OneDrive/Desktop/tt2/backend/target/classes/com/smarttraffic/model/TrafficSignal.class
+
+The called method's class hierarchy was loaded from the following locations:
+
+    com.smarttraffic.model.TrafficSignal: file:/C:/Users/Admin/OneDrive/Desktop/tt2/backend/target/classes/
+
+
+Action:
+
+Correct the classpath of your application so that it contains compatible versions of the classes com.smarttraffic.config.DataInitializer and com.smarttraffic.model.TrafficSignal
+
+2026-03-24T15:43:58.244+05:30  INFO 9448 --- [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopping...
+2026-03-24T15:43:58.244+05:30  INFO 9448 --- [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@238a7e3d]]
+2026-03-24T15:43:58.244+05:30  INFO 9448 --- [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : Stopped.
+2026-03-24T15:43:58.257+05:30  INFO 9448 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: 
+    drop table if exists ambulances cascade 
+Hibernate: 
+    drop table if exists traffic_signals cascade 
+2026-03-24T15:43:58.263+05:30  INFO 9448 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-24T15:43:58.264+05:30  INFO 9448 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+Exception in thread "main" java.lang.IllegalStateException: java.lang.NoSuchMethodError: 'com.smarttraffic.model.TrafficSignal$TrafficSignalBuilder com.smarttraffic.model.TrafficSignal.builder()'
+	at org.springframework.boot.SpringApplication.handleRunFailure(SpringApplication.java:825)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:344)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
+	at com.smarttraffic.SmartTrafficApplication.main(SmartTrafficApplication.java:9)
+Caused by: java.lang.NoSuchMethodError: 'com.smarttraffic.model.TrafficSignal$TrafficSignalBuilder com.smarttraffic.model.TrafficSignal.builder()'
+	at com.smarttraffic.config.DataInitializer.run(DataInitializer.java:30)
+	at org.springframework.boot.SpringApplication.lambda$callRunner$5(SpringApplication.java:790)
+	at org.springframework.util.function.ThrowingConsumer$1.acceptWithException(ThrowingConsumer.java:83)
+	at org.springframework.util.function.ThrowingConsumer.accept(ThrowingConsumer.java:60)
+	at org.springframework.util.function.ThrowingConsumer$1.accept(ThrowingConsumer.java:88)
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:798)
+	at org.springframework.boot.SpringApplication.callRunner(SpringApplication.java:789)
+	at org.springframework.boot.SpringApplication.lambda$callRunners$3(SpringApplication.java:774)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:186)
+	at java.base/java.util.stream.SortedOps$SizedRefSortingSink.end(SortedOps.java:357)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:571)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:153)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:176)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:632)
+	at org.springframework.boot.SpringApplication.callRunners(SpringApplication.java:774)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:341)
+	... 3 more
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.287 s
+[INFO] Finished at: 2026-03-24T15:43:58+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.3:run (default-cli) on project smart-traffic-backend: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

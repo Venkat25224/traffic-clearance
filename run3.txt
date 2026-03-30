@@ -1,0 +1,353 @@
+﻿mvn : WARNING: A 
+terminally deprecated 
+method in 
+sun.misc.Unsafe has 
+been called
+At line:1 char:1
++ mvn clean 
+spring-boot:run 2>&1 
+| Out-File "C:\Users\A
+dmin\OneDrive\De ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (WARNING: A   
+  term...has been     
+called:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+WARNING: sun.misc.Unsa
+fe::staticFieldBase 
+has been called by com
+.google.inject.interna
+l.aop.HiddenClassDefin
+er (file:/C:/apache-ma
+ven-3.9.11/lib/guice-5
+.1.0-classes.jar)
+WARNING: Please 
+consider reporting 
+this to the 
+maintainers of class c
+om.google.inject.inter
+nal.aop.HiddenClassDef
+iner
+WARNING: sun.misc.Unsa
+fe::staticFieldBase 
+will be removed in a 
+future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------< com.smarttraffic:smart-traffic-backend >---------------
+[INFO] Building Smart Traffic Clearance System 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ smart-traffic-backend ---
+[INFO] Deleting C:\Users\Admin\OneDrive\Desktop\tt2\backend\target
+[INFO] 
+[INFO] >>> spring-boot:3.2.3:run (default-cli) > test-compile @ smart-traffic-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ smart-traffic-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ smart-traffic-backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 17 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[26,9] cannot find symbol
+  symbol:   variable log
+  location: class com.smarttraffic.config.DataInitializer
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[30,26] cannot find symbol
+  symbol:   method builder()
+  location: class com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[34,26] cannot find symbol
+  symbol:   method builder()
+  location: class com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[38,26] cannot find symbol
+  symbol:   method builder()
+  location: class com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[42,26] cannot find symbol
+  symbol:   method builder()
+  location: class com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[46,26] cannot find symbol
+  symbol:   method builder()
+  location: class com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[50,26] cannot find symbol
+  symbol:   method builder()
+  location: class com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[59,22] cannot find symbol
+  symbol:   method builder()
+  location: class com.smarttraffic.model.Ambulance
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[66,9] cannot find symbol
+  symbol:   variable log
+  location: class com.smarttraffic.config.DataInitializer
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/AmbulanceService.java:[38,38] cannot find symbol
+  symbol:   method getLatitude()
+  location: variable request of type com.smarttraffic.dto.LocationUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/AmbulanceService.java:[39,39] cannot find symbol
+  symbol:   method getLongitude()
+  location: variable request of type com.smarttraffic.dto.LocationUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/AmbulanceService.java:[40,18] cannot find symbol
+  symbol:   method setStatus(com.smarttraffic.model.Ambulance.AmbulanceStatus)
+  location: variable ambulance of type com.smarttraffic.model.Ambulance
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/AmbulanceService.java:[43,9] cannot find symbol
+  symbol:   variable log
+  location: class com.smarttraffic.service.AmbulanceService
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/AmbulanceService.java:[44,28] cannot find symbol
+  symbol:   method getLatitude()
+  location: variable request of type com.smarttraffic.dto.LocationUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/AmbulanceService.java:[44,51] cannot find symbol
+  symbol:   method getLongitude()
+  location: variable request of type com.smarttraffic.dto.LocationUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[30,15] cannot find symbol
+  symbol:   method setStatus(com.smarttraffic.model.TrafficSignal.SignalStatus)
+  location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[38,20] cannot find symbol
+  symbol:   method getStatus()
+  location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[38,66] cannot find symbol
+  symbol:   method getStatus()
+  location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[39,20] cannot find symbol
+  symbol:   method getLocationName()
+  location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[39,78] cannot find symbol
+  symbol:   method getLocationName()
+  location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[40,20] cannot find symbol
+  symbol:   method getLatitude()
+  location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[40,70] cannot find symbol
+  symbol:   method getLatitude()
+  location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[41,20] cannot find symbol
+  symbol:   method getLongitude()
+  location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[41,72] cannot find symbol
+  symbol:   method getLongitude()
+  location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[42,41] cannot find symbol
+  symbol:   method isManualOverride()
+  location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[58,23] cannot find symbol
+  symbol:   method isManualOverride()
+  location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[61,30] cannot find symbol
+  symbol:   method getLatitude()
+  location: variable ambulance of type com.smarttraffic.model.Ambulance
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[61,55] cannot find symbol
+  symbol:   method getLongitude()
+  location: variable ambulance of type com.smarttraffic.model.Ambulance
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[62,27] cannot find symbol
+  symbol:   method getLatitude()
+  location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[62,49] cannot find symbol
+  symbol:   method getLongitude()
+  location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[69,23] cannot find symbol
+  symbol:   method getStatus()
+  location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[70,17] cannot find symbol
+  symbol:   variable log
+  location: class com.smarttraffic.service.TrafficSignalService
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[71,31] cannot find symbol
+  symbol:   method getId()
+  location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[71,47] cannot find symbol
+  symbol:   method getLocationName()
+  location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[71,73] cannot find symbol
+  symbol:   method getStatus()
+  location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[72,23] cannot find symbol
+  symbol:   method setStatus(com.smarttraffic.model.TrafficSignal.SignalStatus)
+  location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[74,38] cannot find symbol
+  symbol:   method getId()
+  location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/websocket/WebSocketEventPublisher.java:[27,33] constructor RealtimeUpdate in class com.smarttraffic.dto.RealtimeUpdate cannot be applied to given types;
+  required: no arguments
+  found:    com.smarttraffic.model.Ambulance,java.util.List<com.smarttraffic.model.TrafficSignal>,java.lang.String,java.lang.Long
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/websocket/WebSocketEventPublisher.java:[28,9] cannot find symbol
+  symbol:   variable log
+  location: class com.smarttraffic.websocket.WebSocketEventPublisher
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/websocket/WebSocketEventPublisher.java:[36,33] constructor RealtimeUpdate in class com.smarttraffic.dto.RealtimeUpdate cannot be applied to given types;
+  required: no arguments
+  found:    <nulltype>,java.util.List<com.smarttraffic.model.TrafficSignal>,java.lang.String,java.lang.Long
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/controller/TrafficSignalController.java:[29,99] cannot find symbol
+  symbol:   method getId()
+  location: variable created of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/controller/TrafficSignalController.java:[38,16] cannot find symbol
+  symbol:   method setManualOverride(boolean)
+  location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/controller/TrafficSignalController.java:[47,12] cannot find symbol
+  symbol:   method setManualOverride(boolean)
+  location: variable req of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/exception/GlobalExceptionHandler.java:[18,9] cannot find symbol
+  symbol:   variable log
+  location: class com.smarttraffic.exception.GlobalExceptionHandler
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/exception/GlobalExceptionHandler.java:[28,9] cannot find symbol
+  symbol:   variable log
+  location: class com.smarttraffic.exception.GlobalExceptionHandler
+[INFO] 45 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.206 s
+[INFO] Finished at: 2026-03-24T15:45:05+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project smart-traffic-backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[26,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.smarttraffic.config.DataInitializer
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[30,26] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[34,26] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[38,26] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[42,26] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[46,26] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[50,26] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[59,22] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.smarttraffic.model.Ambulance
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/config/DataInitializer.java:[66,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.smarttraffic.config.DataInitializer
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/AmbulanceService.java:[38,38] cannot find symbol
+[ERROR]   symbol:   method getLatitude()
+[ERROR]   location: variable request of type com.smarttraffic.dto.LocationUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/AmbulanceService.java:[39,39] cannot find symbol
+[ERROR]   symbol:   method getLongitude()
+[ERROR]   location: variable request of type com.smarttraffic.dto.LocationUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/AmbulanceService.java:[40,18] cannot find symbol
+[ERROR]   symbol:   method setStatus(com.smarttraffic.model.Ambulance.AmbulanceStatus)
+[ERROR]   location: variable ambulance of type com.smarttraffic.model.Ambulance
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/AmbulanceService.java:[43,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.smarttraffic.service.AmbulanceService
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/AmbulanceService.java:[44,28] cannot find symbol
+[ERROR]   symbol:   method getLatitude()
+[ERROR]   location: variable request of type com.smarttraffic.dto.LocationUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/AmbulanceService.java:[44,51] cannot find symbol
+[ERROR]   symbol:   method getLongitude()
+[ERROR]   location: variable request of type com.smarttraffic.dto.LocationUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[30,15] cannot find symbol
+[ERROR]   symbol:   method setStatus(com.smarttraffic.model.TrafficSignal.SignalStatus)
+[ERROR]   location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[38,20] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[38,66] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[39,20] cannot find symbol
+[ERROR]   symbol:   method getLocationName()
+[ERROR]   location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[39,78] cannot find symbol
+[ERROR]   symbol:   method getLocationName()
+[ERROR]   location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[40,20] cannot find symbol
+[ERROR]   symbol:   method getLatitude()
+[ERROR]   location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[40,70] cannot find symbol
+[ERROR]   symbol:   method getLatitude()
+[ERROR]   location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[41,20] cannot find symbol
+[ERROR]   symbol:   method getLongitude()
+[ERROR]   location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[41,72] cannot find symbol
+[ERROR]   symbol:   method getLongitude()
+[ERROR]   location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[42,41] cannot find symbol
+[ERROR]   symbol:   method isManualOverride()
+[ERROR]   location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[58,23] cannot find symbol
+[ERROR]   symbol:   method isManualOverride()
+[ERROR]   location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[61,30] cannot find symbol
+[ERROR]   symbol:   method getLatitude()
+[ERROR]   location: variable ambulance of type com.smarttraffic.model.Ambulance
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[61,55] cannot find symbol
+[ERROR]   symbol:   method getLongitude()
+[ERROR]   location: variable ambulance of type com.smarttraffic.model.Ambulance
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[62,27] cannot find symbol
+[ERROR]   symbol:   method getLatitude()
+[ERROR]   location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[62,49] cannot find symbol
+[ERROR]   symbol:   method getLongitude()
+[ERROR]   location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[69,23] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[70,17] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.smarttraffic.service.TrafficSignalService
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[71,31] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[71,47] cannot find symbol
+[ERROR]   symbol:   method getLocationName()
+[ERROR]   location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[71,73] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[72,23] cannot find symbol
+[ERROR]   symbol:   method setStatus(com.smarttraffic.model.TrafficSignal.SignalStatus)
+[ERROR]   location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/service/TrafficSignalService.java:[74,38] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable signal of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/websocket/WebSocketEventPublisher.java:[27,33] constructor RealtimeUpdate in class com.smarttraffic.dto.RealtimeUpdate cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    com.smarttraffic.model.Ambulance,java.util.List<com.smarttraffic.model.TrafficSignal>,java.lang.String,java.lang.Long
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/websocket/WebSocketEventPublisher.java:[28,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.smarttraffic.websocket.WebSocketEventPublisher
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/websocket/WebSocketEventPublisher.java:[36,33] constructor RealtimeUpdate in class com.smarttraffic.dto.RealtimeUpdate cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    <nulltype>,java.util.List<com.smarttraffic.model.TrafficSignal>,java.lang.String,java.lang.Long
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/controller/TrafficSignalController.java:[29,99] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable created of type com.smarttraffic.model.TrafficSignal
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/controller/TrafficSignalController.java:[38,16] cannot find symbol
+[ERROR]   symbol:   method setManualOverride(boolean)
+[ERROR]   location: variable request of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/controller/TrafficSignalController.java:[47,12] cannot find symbol
+[ERROR]   symbol:   method setManualOverride(boolean)
+[ERROR]   location: variable req of type com.smarttraffic.dto.SignalUpdateRequest
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/exception/GlobalExceptionHandler.java:[18,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.smarttraffic.exception.GlobalExceptionHandler
+[ERROR] /C:/Users/Admin/OneDrive/Desktop/tt2/backend/src/main/java/com/smarttraffic/exception/GlobalExceptionHandler.java:[28,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.smarttraffic.exception.GlobalExceptionHandler
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
